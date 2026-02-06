@@ -1,0 +1,25 @@
+# --- Dependencies ---
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# --- Environment & Security (NEVER commit these!) ---
+.env
+.env.local
+.env.production
+*.log
+npm-debug.log*
+
+# --- Build Outputs (Don't commit what you can generate) ---
+dist/
+build/
+server/public/  # Since this is where we copied the client build in your Dockerfile
+
+# --- OS & IDE Junk ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Database Data ---
+# If you mapped your MySQL volume to a folder in your project, ignore it!
+mysql_data/
